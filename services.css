@@ -1,0 +1,22 @@
+.services-container {
+    padding-top: 20px;
+    display: flex;
+    flex-wrap: wrap; /* Allows wrapping to next row if necessary */
+    justify-content:space-between; 
+    gap: 30px;
+    /* Space between images */
+    
+    
+}
+.service-card {
+    flex: 1 1 calc(33.333% - 20px); /* 3 cards per row with some gap */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
